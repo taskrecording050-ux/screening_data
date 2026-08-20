@@ -1,0 +1,501 @@
+candidate_id,years_experience,num_prior_roles,has_referral,application_source,screening_outcome
+CAND-3130,5.3,3,No,Job board,Hold
+CAND-3291,4.7,0,No,Job board,Reject
+CAND-3037,1.9,2,No,Job board,Reject
+CAND-3239,8.3,5,No,Recruiter outreach,Advance
+CAND-3191,3.1,7,No,Referral,Advance
+CAND-3420,2.7,2,No,Recruiter outreach,Hold
+CAND-3323,5.8,7,No,Job board,Hold
+CAND-3027,3.5,0,No,Job board,Reject
+CAND-3211,6.1,0,No,Job board,Hold
+CAND-3484,0.7,0,No,University fair,Reject
+CAND-3170,7.7,3,No,Referral,Advance
+CAND-3153,4.3,4,Yes,Job board,Advance
+CAND-3241,0.7,2,Yes,Recruiter outreach,Hold
+CAND-3321,4.3,5,No,Job board,Hold
+CAND-3424,2.9,5,No,Job board,Hold
+CAND-3179,0.7,4,No,Recruiter outreach,Hold
+CAND-3436,2.7,4,No,Referral,Hold
+CAND-3087,5.4,7,No,University fair,Hold
+CAND-3112,6.7,1,Yes,University fair,Hold
+CAND-3450,3.9,2,No,Recruiter outreach,Reject
+CAND-3157,2.0,6,No,University fair,Hold
+CAND-3126,0.8,2,No,Job board,Reject
+CAND-3490,1.2,4,No,University fair,Reject
+CAND-3080,1.2,3,Yes,Job board,Reject
+CAND-3073,8.7,5,No,Referral,Advance
+CAND-3132,2.4,2,No,University fair,Reject
+CAND-3204,6.5,3,No,Job board,Hold
+CAND-3462,3.4,0,No,Recruiter outreach,Reject
+CAND-3384,2.3,6,No,Recruiter outreach,Hold
+CAND-3272,0.7,7,No,Referral,Hold
+CAND-3344,2.4,4,No,Job board,Reject
+CAND-3378,2.1,1,Yes,University fair,Hold
+CAND-3101,1.6,7,No,Job board,Hold
+CAND-3290,0.6,0,No,Recruiter outreach,Reject
+CAND-3196,2.2,0,No,Recruiter outreach,Reject
+CAND-3266,3.4,2,Yes,Referral,Hold
+CAND-3357,2.7,1,No,University fair,Reject
+CAND-3415,1.4,3,No,Job board,Reject
+CAND-3313,8.7,7,No,Job board,Advance
+CAND-3268,6.6,0,No,Referral,Hold
+CAND-3330,5.5,3,No,Recruiter outreach,Hold
+CAND-3102,6.9,7,Yes,Recruiter outreach,Advance
+CAND-3209,9.2,6,No,Job board,Advance
+CAND-3177,6.7,5,No,Job board,Hold
+CAND-3247,7.2,7,No,Job board,Advance
+CAND-3144,2.2,3,No,University fair,Hold
+CAND-3136,3.8,0,Yes,Job board,Hold
+CAND-3240,7.2,7,Yes,Recruiter outreach,Advance
+CAND-3408,4.2,1,Yes,Referral,Hold
+CAND-3057,2.7,0,No,Recruiter outreach,Reject
+CAND-3194,1.8,6,No,Referral,Hold
+CAND-3489,5.9,6,No,Job board,Advance
+CAND-3189,3.7,2,No,Recruiter outreach,Reject
+CAND-3081,2.3,2,Yes,Job board,Hold
+CAND-3111,1.7,6,Yes,Recruiter outreach,Advance
+CAND-3134,3.4,4,Yes,University fair,Hold
+CAND-3227,2.4,3,No,Recruiter outreach,Reject
+CAND-3203,8.5,6,No,Referral,Advance
+CAND-3334,2.2,5,No,Job board,Reject
+CAND-3159,4.1,0,No,Recruiter outreach,Reject
+CAND-3016,8.6,0,No,Job board,Advance
+CAND-3014,3.2,7,No,Job board,Hold
+CAND-3040,9.1,5,No,Job board,Advance
+CAND-3210,1.6,7,No,Job board,Hold
+CAND-3051,0.2,4,No,Job board,Reject
+CAND-3262,1.9,0,No,Job board,Reject
+CAND-3327,3.7,3,No,University fair,Reject
+CAND-3043,2.6,5,No,Job board,Reject
+CAND-3243,2.8,0,No,Job board,Reject
+CAND-3255,5.0,6,Yes,University fair,Advance
+CAND-3406,6.9,7,No,Referral,Advance
+CAND-3385,2.3,5,No,Recruiter outreach,Hold
+CAND-3355,4.9,2,No,Job board,Reject
+CAND-3066,4.8,6,No,University fair,Hold
+CAND-3155,2.9,0,No,Job board,Reject
+CAND-3338,2.9,1,No,Job board,Reject
+CAND-3296,10.4,3,Yes,Referral,Advance
+CAND-3340,2.1,4,No,Job board,Reject
+CAND-3445,4.6,5,Yes,Referral,Advance
+CAND-3388,3.3,1,No,Referral,Reject
+CAND-3015,4.3,0,No,Recruiter outreach,Reject
+CAND-3107,0.7,7,No,Job board,Hold
+CAND-3116,1.4,6,No,Referral,Hold
+CAND-3139,3.1,4,No,Referral,Hold
+CAND-3364,0.5,6,Yes,Recruiter outreach,Hold
+CAND-3067,0.9,7,No,Recruiter outreach,Hold
+CAND-3429,0.9,6,No,Job board,Reject
+CAND-3180,0.8,2,No,Job board,Reject
+CAND-3469,0.9,5,No,Referral,Hold
+CAND-3382,2.9,7,No,Job board,Hold
+CAND-3299,3.3,5,No,Recruiter outreach,Hold
+CAND-3457,3.4,6,No,University fair,Hold
+CAND-3124,3.7,6,No,University fair,Hold
+CAND-3236,2.1,6,No,Recruiter outreach,Hold
+CAND-3399,3.9,7,No,Recruiter outreach,Hold
+CAND-3367,10.4,6,No,University fair,Advance
+CAND-3302,1.6,2,No,University fair,Reject
+CAND-3175,7.2,6,No,University fair,Hold
+CAND-3348,6.8,5,No,Job board,Hold
+CAND-3356,2.6,3,No,Referral,Hold
+CAND-3280,5.2,0,Yes,Referral,Hold
+CAND-3190,4.7,5,No,Job board,Hold
+CAND-3103,4.3,5,No,Referral,Hold
+CAND-3201,6.7,2,No,Job board,Hold
+CAND-3402,8.1,3,Yes,Recruiter outreach,Advance
+CAND-3186,3.0,6,No,Recruiter outreach,Hold
+CAND-3224,2.8,0,No,Job board,Reject
+CAND-3390,7.0,6,Yes,Referral,Advance
+CAND-3244,0.9,7,No,Recruiter outreach,Hold
+CAND-3310,2.8,1,No,Job board,Reject
+CAND-3083,1.6,2,No,Recruiter outreach,Reject
+CAND-3164,5.4,1,No,Recruiter outreach,Hold
+CAND-3441,1.8,6,Yes,Job board,Hold
+CAND-3137,2.0,1,No,University fair,Reject
+CAND-3061,2.9,1,Yes,Referral,Hold
+CAND-3214,1.9,4,No,University fair,Reject
+CAND-3342,5.3,6,No,Referral,Advance
+CAND-3127,2.5,6,No,Job board,Hold
+CAND-3369,1.5,7,No,Job board,Hold
+CAND-3059,2.7,3,No,Referral,Hold
+CAND-3197,12.1,5,Yes,University fair,Advance
+CAND-3105,0.8,4,No,Job board,Reject
+CAND-3010,8.3,6,No,Job board,Advance
+CAND-3055,1.7,0,No,Recruiter outreach,Reject
+CAND-3451,10.9,0,Yes,Referral,Advance
+CAND-3233,0.3,2,Yes,Referral,Hold
+CAND-3056,4.8,3,No,Job board,Hold
+CAND-3358,3.7,4,No,University fair,Hold
+CAND-3161,2.8,0,Yes,Job board,Reject
+CAND-3088,4.2,0,No,University fair,Reject
+CAND-3294,6.7,4,No,Job board,Hold
+CAND-3024,1.1,6,No,Recruiter outreach,Hold
+CAND-3114,4.7,3,Yes,Recruiter outreach,Advance
+CAND-3396,4.2,5,No,Job board,Hold
+CAND-3031,0.9,5,No,Job board,Reject
+CAND-3339,5.8,7,No,Job board,Hold
+CAND-3254,2.3,2,No,Referral,Reject
+CAND-3287,9.7,3,No,Job board,Advance
+CAND-3439,2.8,1,Yes,Job board,Hold
+CAND-3305,1.2,7,No,University fair,Reject
+CAND-3353,1.0,1,Yes,Job board,Hold
+CAND-3259,1.3,5,No,Referral,Hold
+CAND-3443,1.1,1,No,University fair,Reject
+CAND-3328,14.6,6,No,Recruiter outreach,Advance
+CAND-3128,14.9,6,No,Job board,Advance
+CAND-3463,4.1,4,Yes,Referral,Hold
+CAND-3123,1.8,6,Yes,Referral,Advance
+CAND-3333,5.1,6,No,Referral,Hold
+CAND-3273,2.3,2,No,Referral,Hold
+CAND-3497,4.7,0,Yes,Job board,Hold
+CAND-3098,3.3,3,No,Recruiter outreach,Hold
+CAND-3401,0.9,6,No,Recruiter outreach,Hold
+CAND-3452,3.8,3,No,Job board,Reject
+CAND-3166,2.8,0,No,Referral,Reject
+CAND-3218,2.5,0,Yes,Job board,Reject
+CAND-3230,4.2,0,No,Job board,Hold
+CAND-3146,5.1,7,No,University fair,Hold
+CAND-3434,2.5,3,No,Referral,Hold
+CAND-3351,4.0,4,No,Job board,Hold
+CAND-3397,5.6,6,Yes,Recruiter outreach,Advance
+CAND-3229,6.4,6,No,Job board,Hold
+CAND-3427,4.3,0,Yes,Job board,Hold
+CAND-3306,7.7,0,No,Recruiter outreach,Hold
+CAND-3449,6.8,5,Yes,Recruiter outreach,Advance
+CAND-3108,2.4,4,Yes,Job board,Hold
+CAND-3251,4.2,7,No,Recruiter outreach,Hold
+CAND-3003,2.1,5,Yes,Job board,Hold
+CAND-3392,0.6,5,No,Job board,Reject
+CAND-3185,1.7,6,No,Job board,Hold
+CAND-3082,2.6,4,No,University fair,Reject
+CAND-3412,1.8,7,No,Job board,Hold
+CAND-3053,11.8,3,Yes,University fair,Advance
+CAND-3370,1.1,7,Yes,Referral,Advance
+CAND-3084,1.1,4,No,Recruiter outreach,Hold
+CAND-3431,4.4,7,No,University fair,Hold
+CAND-3487,1.9,1,No,Job board,Reject
+CAND-3270,4.3,2,No,University fair,Hold
+CAND-3425,4.8,7,Yes,Job board,Advance
+CAND-3345,3.4,1,No,University fair,Reject
+CAND-3074,4.6,4,No,Job board,Reject
+CAND-3458,1.5,7,Yes,Job board,Hold
+CAND-3407,1.8,5,No,University fair,Hold
+CAND-3278,3.2,7,No,University fair,Hold
+CAND-3317,2.3,0,No,University fair,Reject
+CAND-3023,6.4,6,Yes,Recruiter outreach,Advance
+CAND-3282,5.9,4,No,University fair,Hold
+CAND-3154,1.5,3,Yes,Job board,Hold
+CAND-3225,1.5,4,No,Job board,Reject
+CAND-3281,3.5,6,No,Job board,Reject
+CAND-3459,5.4,1,No,Job board,Hold
+CAND-3343,1.6,6,Yes,Referral,Advance
+CAND-3050,2.4,1,No,Job board,Reject
+CAND-3038,1.8,4,Yes,Recruiter outreach,Hold
+CAND-3193,7.3,1,Yes,Job board,Hold
+CAND-3284,4.7,0,Yes,Job board,Hold
+CAND-3188,5.2,4,Yes,Job board,Hold
+CAND-3485,5.2,7,No,Referral,Advance
+CAND-3005,3.9,0,No,University fair,Reject
+CAND-3075,0.7,4,No,Job board,Reject
+CAND-3142,2.5,5,No,Referral,Hold
+CAND-3047,3.7,5,Yes,Job board,Hold
+CAND-3046,3.9,3,No,Job board,Reject
+CAND-3070,2.1,2,No,Recruiter outreach,Reject
+CAND-3496,3.7,1,Yes,Recruiter outreach,Hold
+CAND-3079,2.8,2,No,Job board,Reject
+CAND-3030,9.2,2,Yes,University fair,Advance
+CAND-3011,3.6,1,No,Job board,Hold
+CAND-3468,3.5,7,No,Job board,Hold
+CAND-3475,2.5,2,No,Referral,Hold
+CAND-3446,0.5,1,No,Job board,Reject
+CAND-3354,3.7,1,Yes,Recruiter outreach,Hold
+CAND-3115,4.4,0,Yes,Recruiter outreach,Hold
+CAND-3025,6.7,6,No,Job board,Advance
+CAND-3195,3.3,2,No,Recruiter outreach,Hold
+CAND-3271,2.2,1,No,Job board,Reject
+CAND-3065,7.3,7,Yes,Job board,Advance
+CAND-3260,1.3,1,Yes,University fair,Hold
+CAND-3045,5.0,1,No,Referral,Hold
+CAND-3248,2.4,3,No,Job board,Reject
+CAND-3488,3.4,3,No,Job board,Reject
+CAND-3478,6.2,1,No,Job board,Hold
+CAND-3448,2.6,2,No,Job board,Hold
+CAND-3466,5.3,1,No,Referral,Hold
+CAND-3483,3.9,5,Yes,Job board,Hold
+CAND-3068,4.4,1,No,Referral,Hold
+CAND-3021,4.2,5,No,Referral,Hold
+CAND-3077,0.7,4,No,Recruiter outreach,Hold
+CAND-3381,3.3,7,No,University fair,Hold
+CAND-3442,0.6,0,No,Job board,Reject
+CAND-3394,8.8,6,No,University fair,Advance
+CAND-3279,9.8,7,No,Referral,Advance
+CAND-3058,5.5,0,No,Job board,Hold
+CAND-3125,6.3,7,No,Referral,Hold
+CAND-3228,3.9,3,No,Job board,Hold
+CAND-3042,12.1,6,No,University fair,Advance
+CAND-3004,5.5,4,No,Recruiter outreach,Advance
+CAND-3121,2.3,5,No,Recruiter outreach,Hold
+CAND-3168,7.4,2,Yes,Referral,Advance
+CAND-3140,0.8,6,No,Job board,Hold
+CAND-3319,7.7,3,No,Recruiter outreach,Advance
+CAND-3064,1.9,7,No,Job board,Hold
+CAND-3326,1.7,5,No,Job board,Reject
+CAND-3109,1.0,4,No,Recruiter outreach,Reject
+CAND-3455,4.0,0,No,Recruiter outreach,Reject
+CAND-3118,5.9,3,No,Referral,Hold
+CAND-3205,3.5,6,Yes,Recruiter outreach,Hold
+CAND-3411,3.1,7,Yes,Recruiter outreach,Advance
+CAND-3491,3.9,4,No,Job board,Hold
+CAND-3303,7.5,1,No,Recruiter outreach,Hold
+CAND-3006,4.2,2,No,Referral,Reject
+CAND-3465,7.5,1,No,Job board,Hold
+CAND-3269,4.6,2,Yes,Referral,Hold
+CAND-3018,0.8,4,No,Job board,Reject
+CAND-3416,1.6,7,No,Job board,Reject
+CAND-3237,4.9,4,No,University fair,Hold
+CAND-3261,6.5,4,Yes,Job board,Hold
+CAND-3472,4.2,3,No,Job board,Reject
+CAND-3301,1.1,3,Yes,Job board,Hold
+CAND-3122,7.5,4,No,University fair,Advance
+CAND-3078,6.4,7,Yes,Recruiter outreach,Advance
+CAND-3393,3.2,1,No,Job board,Reject
+CAND-3151,4.8,5,No,Job board,Hold
+CAND-3286,3.0,6,No,Job board,Hold
+CAND-3163,1.7,3,No,Job board,Reject
+CAND-3454,2.3,6,No,Job board,Reject
+CAND-3265,1.4,6,No,University fair,Hold
+CAND-3371,4.5,2,No,Job board,Hold
+CAND-3473,2.7,4,No,Recruiter outreach,Hold
+CAND-3143,0.8,2,Yes,Referral,Hold
+CAND-3395,3.6,2,No,Referral,Hold
+CAND-3298,2.4,4,No,University fair,Hold
+CAND-3199,3.8,4,No,Job board,Reject
+CAND-3041,11.6,7,No,Job board,Advance
+CAND-3288,3.8,1,Yes,Job board,Hold
+CAND-3332,2.1,5,Yes,Job board,Hold
+CAND-3231,3.3,0,Yes,Referral,Hold
+CAND-3245,4.1,7,No,Job board,Hold
+CAND-3376,1.5,1,No,University fair,Reject
+CAND-3418,1.0,4,No,University fair,Reject
+CAND-3314,2.9,3,Yes,Job board,Hold
+CAND-3263,0.4,4,No,University fair,Reject
+CAND-3029,1.7,6,No,Job board,Reject
+CAND-3238,5.3,3,Yes,Referral,Advance
+CAND-3250,2.8,2,No,University fair,Reject
+CAND-3162,1.6,7,No,Recruiter outreach,Hold
+CAND-3149,1.1,5,Yes,Recruiter outreach,Hold
+CAND-3377,6.1,2,No,Referral,Hold
+CAND-3373,2.3,5,Yes,Recruiter outreach,Advance
+CAND-3094,1.9,7,No,University fair,Hold
+CAND-3493,2.4,4,No,Recruiter outreach,Reject
+CAND-3221,3.1,1,No,Job board,Hold
+CAND-3085,1.7,4,No,Recruiter outreach,Reject
+CAND-3187,3.3,5,No,University fair,Hold
+CAND-3089,2.6,3,No,Job board,Reject
+CAND-3320,5.4,1,No,Job board,Hold
+CAND-3034,5.7,3,Yes,Job board,Hold
+CAND-3217,3.5,0,No,University fair,Reject
+CAND-3072,7.3,5,No,University fair,Hold
+CAND-3220,2.6,0,No,Referral,Hold
+CAND-3304,9.5,1,No,Job board,Advance
+CAND-3374,1.3,7,No,University fair,Reject
+CAND-3464,5.2,0,Yes,Referral,Hold
+CAND-3012,2.4,0,No,Recruiter outreach,Reject
+CAND-3198,4.3,2,No,Job board,Reject
+CAND-3213,1.7,0,No,Job board,Reject
+CAND-3437,1.4,1,No,Job board,Reject
+CAND-3234,3.2,7,Yes,University fair,Hold
+CAND-3417,2.7,5,No,Job board,Reject
+CAND-3347,3.7,5,No,University fair,Hold
+CAND-3389,4.0,1,Yes,Referral,Hold
+CAND-3096,1.2,2,No,Referral,Hold
+CAND-3325,1.7,6,Yes,Job board,Hold
+CAND-3297,4.3,3,No,Job board,Hold
+CAND-3063,5.1,0,Yes,Job board,Hold
+CAND-3222,1.4,1,No,Referral,Reject
+CAND-3095,6.5,3,No,Referral,Hold
+CAND-3013,5.5,7,No,Job board,Advance
+CAND-3017,4.7,3,No,Job board,Hold
+CAND-3361,2.8,1,Yes,University fair,Hold
+CAND-3246,4.3,2,No,Job board,Reject
+CAND-3387,3.0,4,Yes,Referral,Advance
+CAND-3207,5.3,4,No,University fair,Hold
+CAND-3090,4.5,4,No,Referral,Hold
+CAND-3307,4.6,5,No,Referral,Hold
+CAND-3329,3.4,4,No,Referral,Hold
+CAND-3359,1.5,5,No,Recruiter outreach,Reject
+CAND-3039,5.7,7,No,Job board,Advance
+CAND-3086,1.4,4,Yes,Job board,Hold
+CAND-3181,1.4,2,No,Job board,Hold
+CAND-3430,3.5,1,Yes,Job board,Hold
+CAND-3145,7.0,0,No,Job board,Hold
+CAND-3158,3.9,2,Yes,Referral,Advance
+CAND-3404,11.7,2,Yes,Job board,Advance
+CAND-3365,4.7,1,No,Recruiter outreach,Hold
+CAND-3366,9.3,3,No,Recruiter outreach,Hold
+CAND-3349,4.0,6,No,Referral,Hold
+CAND-3200,4.9,2,No,Job board,Hold
+CAND-3292,3.0,4,Yes,Job board,Hold
+CAND-3071,4.5,3,No,Job board,Hold
+CAND-3426,2.4,6,No,Job board,Hold
+CAND-3414,3.1,6,No,Recruiter outreach,Hold
+CAND-3499,8.0,7,No,Job board,Advance
+CAND-3391,5.8,7,No,University fair,Hold
+CAND-3476,4.3,0,No,Referral,Reject
+CAND-3461,3.3,7,No,Job board,Hold
+CAND-3386,10.4,5,No,Recruiter outreach,Advance
+CAND-3133,2.9,7,No,University fair,Hold
+CAND-3060,5.5,0,No,Job board,Reject
+CAND-3481,5.2,2,No,Recruiter outreach,Hold
+CAND-3477,3.3,0,No,Job board,Reject
+CAND-3100,11.3,7,No,Referral,Advance
+CAND-3019,2.9,3,No,Job board,Reject
+CAND-3471,3.0,0,Yes,Job board,Reject
+CAND-3460,4.4,3,No,Job board,Reject
+CAND-3264,1.4,7,No,University fair,Hold
+CAND-3276,8.2,6,Yes,Job board,Advance
+CAND-3008,5.2,2,No,Job board,Hold
+CAND-3309,3.9,6,No,Recruiter outreach,Hold
+CAND-3283,1.3,6,No,Referral,Hold
+CAND-3470,5.4,6,No,University fair,Advance
+CAND-3092,2.1,2,No,Job board,Reject
+CAND-3252,1.6,7,No,Job board,Reject
+CAND-3032,2.9,1,No,University fair,Reject
+CAND-3135,0.5,2,Yes,University fair,Reject
+CAND-3022,6.1,6,No,Job board,Advance
+CAND-3062,1.3,4,No,Recruiter outreach,Hold
+CAND-3482,1.3,5,No,Job board,Reject
+CAND-3215,7.5,1,No,University fair,Reject
+CAND-3409,0.9,5,No,Job board,Hold
+CAND-3419,0.5,4,Yes,Job board,Hold
+CAND-3257,1.0,6,No,Job board,Reject
+CAND-3052,6.8,0,No,Job board,Hold
+CAND-3410,1.7,4,No,Recruiter outreach,Hold
+CAND-3173,3.6,3,Yes,Job board,Hold
+CAND-3035,3.2,5,Yes,Job board,Hold
+CAND-3178,3.8,6,No,Job board,Hold
+CAND-3167,3.2,5,Yes,Referral,Hold
+CAND-3226,8.4,3,Yes,University fair,Advance
+CAND-3120,6.5,5,No,Recruiter outreach,Advance
+CAND-3275,3.3,2,No,Job board,Reject
+CAND-3044,1.1,6,No,Job board,Reject
+CAND-3300,5.3,2,Yes,Recruiter outreach,Advance
+CAND-3324,9.2,6,No,Job board,Advance
+CAND-3076,5.5,1,No,Job board,Reject
+CAND-3208,1.0,5,No,Recruiter outreach,Reject
+CAND-3368,6.0,2,Yes,Job board,Hold
+CAND-3212,2.5,4,No,Job board,Reject
+CAND-3267,5.4,6,Yes,Recruiter outreach,Advance
+CAND-3311,5.3,2,No,Referral,Hold
+CAND-3216,2.6,6,No,Job board,Hold
+CAND-3433,4.2,1,No,University fair,Reject
+CAND-3009,3.9,7,No,Referral,Hold
+CAND-3403,3.3,0,Yes,Job board,Hold
+CAND-3421,1.5,7,No,University fair,Hold
+CAND-3285,4.6,3,Yes,Job board,Advance
+CAND-3295,1.7,7,No,Job board,Hold
+CAND-3104,3.8,4,Yes,University fair,Hold
+CAND-3312,7.0,4,Yes,Job board,Advance
+CAND-3432,6.8,4,No,Job board,Hold
+CAND-3492,3.7,7,No,Job board,Hold
+CAND-3091,8.6,4,No,Job board,Advance
+CAND-3182,5.8,6,Yes,Job board,Advance
+CAND-3315,0.7,3,No,Job board,Reject
+CAND-3453,1.9,4,Yes,Recruiter outreach,Hold
+CAND-3172,0.5,7,Yes,Job board,Hold
+CAND-3232,4.1,3,Yes,Job board,Hold
+CAND-3467,3.7,5,No,Referral,Hold
+CAND-3036,4.1,3,Yes,Recruiter outreach,Hold
+CAND-3156,1.8,7,Yes,University fair,Advance
+CAND-3002,4.8,6,Yes,Job board,Advance
+CAND-3242,4.0,2,No,Job board,Hold
+CAND-3308,5.2,5,No,Job board,Advance
+CAND-3289,3.4,6,Yes,Job board,Hold
+CAND-3048,10.8,7,Yes,Job board,Advance
+CAND-3141,6.4,6,No,Job board,Hold
+CAND-3223,1.2,7,No,Job board,Hold
+CAND-3352,2.2,4,No,Referral,Reject
+CAND-3183,1.8,5,No,University fair,Reject
+CAND-3331,2.2,3,Yes,Job board,Reject
+CAND-3495,9.0,5,No,Recruiter outreach,Advance
+CAND-3479,0.7,3,Yes,Job board,Reject
+CAND-3160,4.0,2,No,Job board,Hold
+CAND-3336,3.2,1,No,Job board,Reject
+CAND-3400,5.6,4,No,Job board,Hold
+CAND-3219,3.8,3,No,University fair,Reject
+CAND-3099,0.6,6,Yes,Recruiter outreach,Hold
+CAND-3380,2.7,4,Yes,University fair,Hold
+CAND-3235,0.6,4,No,Referral,Reject
+CAND-3444,6.3,7,Yes,Job board,Advance
+CAND-3117,6.2,4,No,University fair,Advance
+CAND-3341,6.4,5,Yes,Recruiter outreach,Advance
+CAND-3001,4.4,6,No,Recruiter outreach,Reject
+CAND-3113,8.1,3,No,Referral,Advance
+CAND-3494,2.1,1,No,University fair,Reject
+CAND-3174,4.2,3,No,Job board,Hold
+CAND-3253,5.5,0,No,University fair,Hold
+CAND-3438,2.4,1,No,Referral,Reject
+CAND-3184,5.4,4,No,University fair,Hold
+CAND-3165,0.5,7,No,University fair,Reject
+CAND-3372,1.7,5,Yes,Recruiter outreach,Hold
+CAND-3274,2.2,3,No,University fair,Reject
+CAND-3192,3.7,3,No,Job board,Hold
+CAND-3000,0.9,2,No,Recruiter outreach,Reject
+CAND-3054,5.9,1,No,Job board,Hold
+CAND-3375,0.6,0,Yes,Recruiter outreach,Hold
+CAND-3028,7.0,5,No,University fair,Hold
+CAND-3206,6.6,4,Yes,Job board,Advance
+CAND-3383,3.9,4,No,Referral,Hold
+CAND-3486,6.9,3,No,Referral,Hold
+CAND-3049,6.6,6,No,University fair,Hold
+CAND-3350,6.5,4,Yes,Job board,Advance
+CAND-3020,1.9,7,No,Referral,Hold
+CAND-3293,3.6,2,No,University fair,Reject
+CAND-3176,1.7,2,No,Recruiter outreach,Reject
+CAND-3335,2.6,3,No,Recruiter outreach,Reject
+CAND-3379,6.6,3,Yes,Referral,Advance
+CAND-3033,3.0,3,No,University fair,Reject
+CAND-3171,1.1,5,No,Job board,Reject
+CAND-3007,4.8,2,Yes,Job board,Hold
+CAND-3318,5.5,7,Yes,University fair,Advance
+CAND-3498,7.5,7,No,University fair,Advance
+CAND-3106,4.0,4,No,Referral,Hold
+CAND-3413,1.1,1,Yes,University fair,Reject
+CAND-3097,4.3,2,Yes,Referral,Advance
+CAND-3110,1.4,0,Yes,Job board,Reject
+CAND-3360,3.6,7,No,Recruiter outreach,Hold
+CAND-3069,1.4,5,No,Job board,Reject
+CAND-3346,5.5,4,Yes,Job board,Advance
+CAND-3435,3.5,4,No,Referral,Hold
+CAND-3129,4.0,3,No,University fair,Hold
+CAND-3316,1.6,7,No,University fair,Hold
+CAND-3447,1.9,0,Yes,Recruiter outreach,Reject
+CAND-3258,1.5,2,No,Referral,Reject
+CAND-3322,3.9,7,No,Job board,Advance
+CAND-3150,4.0,1,No,University fair,Hold
+CAND-3474,4.4,0,No,University fair,Reject
+CAND-3337,2.2,0,Yes,University fair,Hold
+CAND-3026,2.8,7,No,Job board,Hold
+CAND-3398,2.4,5,Yes,Referral,Advance
+CAND-3423,8.4,6,No,Referral,Advance
+CAND-3093,3.4,5,No,Recruiter outreach,Hold
+CAND-3428,9.7,4,Yes,Referral,Advance
+CAND-3148,4.0,3,No,Recruiter outreach,Hold
+CAND-3480,4.0,1,Yes,Recruiter outreach,Hold
+CAND-3422,2.5,3,No,Referral,Hold
+CAND-3119,3.0,6,No,Job board,Hold
+CAND-3405,5.3,2,No,University fair,Hold
+CAND-3138,0.5,5,No,Job board,Hold
+CAND-3169,4.1,7,No,University fair,Hold
+CAND-3363,3.4,7,No,Recruiter outreach,Hold
+CAND-3202,4.0,0,Yes,Recruiter outreach,Hold
+CAND-3147,7.0,3,No,University fair,Hold
+CAND-3277,1.4,3,No,University fair,Reject
+CAND-3256,4.8,6,Yes,Job board,Advance
+CAND-3456,6.2,5,No,University fair,Hold
+CAND-3440,11.0,0,No,Job board,Hold
+CAND-3131,2.7,0,No,Recruiter outreach,Reject
+CAND-3249,2.1,2,No,Recruiter outreach,Hold
+CAND-3152,6.4,4,Yes,Recruiter outreach,Advance
+CAND-3362,1.6,1,No,Recruiter outreach,Reject
